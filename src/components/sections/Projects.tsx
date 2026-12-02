@@ -101,25 +101,12 @@ const projects: Project[] = [
       'This system centralizes employee records, project mapping, and admin operations. Relational data design keeps assignments consistent, while CRUD flows and dashboards help managers track staffing and delivery status quickly.',
   },
   {
-    title: 'User Management System',
-    description:
-      'Secure backend-driven user administrative tool with complete authentication flow and RESTful API integration.',
-    tech: ['React', 'Node.js', 'Express.js', 'MySQL'],
-    features: ['Auth Systems', 'Axios Integration', 'CRUD Operations', 'Secure API Endpoints'],
-    link: '',
-    color: 'border-[#3b82f6]',
-    motto: 'Secure identity and access management made practical.',
-    why: 'Created to demonstrate full authentication, authorization, and admin CRUD over a real Express + MySQL stack.',
-    details:
-      'Users can be registered, authenticated, and managed through protected REST endpoints. Axios powers frontend-backend communication, while secure APIs and role-aware flows keep administrative actions controlled.',
-  },
-  {
     title: 'Countries Weather and Population Application',
     description:
       'Explore country data with search, charts, and authenticated APIs — a full-stack app for browsing and analyzing global information.',
     tech: ['React', 'Redux', 'Express.js', 'MySQL'],
     features: ['Country Search', 'Data Charts', 'JWT Auth', 'REST API'],
-    link: '',
+    link: 'https://population-weather-application.vercel.app?_vercel_share=JOXoj2ochvqLOZsVMDfu1dgsJIqMyrpW',
     color: 'border-neonCyan',
     motto: 'Make global country data searchable and insightful.',
     why: 'Used to practice full-stack data apps — authenticated APIs, Redux state, and visual analytics over structured country records.',
